@@ -24,11 +24,6 @@
 
 ---
 
-### `> whoami`
-
-```bash
-$ cat /etc/profile.d/tbf.sh
-
 NAME     : TBFPUMBA (aka cocofembo-glitch)
 ROLE     : Python Developer · OSINT Researcher · Ethical Hacker
 OS       : Termux · Linux · Android
